@@ -1,0 +1,36 @@
+{
+  "group_id": "15321da8-4c98-4108-8763-b9c260dc945a",
+  "states": [
+    {
+      "character": {
+        "id": "c62511d9-4b43-4c2b-8f0a-a609ad259b44",
+        "name": "Idle",
+        "prompt": "O Infectado de Lodo (Inimigo de Zona H\u00famida):\n\nComportamento: Uma varia\u00e7\u00e3o do infetado b\u00e1sico que se esconde em zonas de esgotos ou p\u00e2ntanos, aplicando um efeito de lentid\u00e3o tempor\u00e1ria ao morder o jogador.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-05T14:59:18.206145+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-05T15:02:24.871709"
+}

@@ -1,0 +1,36 @@
+{
+  "group_id": "dc63175a-d390-417a-a655-a288d1df87f9",
+  "states": [
+    {
+      "character": {
+        "id": "5878d32e-c0e7-4b9e-86f5-f758d0c5b65d",
+        "name": "Idle",
+        "prompt": "A sombra:\nPossui uma forma human\u00f3ide inst\u00e1vel, com contornos difusos e transl\u00facidos que lembram uma silhueta humana deformada.\n\nTextura e Efeitos Visuais: O seu corpo parece fundir-se com o cen\u00e1rio e com as distor\u00e7\u00f5es temporais do jogo, apresentando um aspeto sombrio e espectral que cintila subtilmente",
+        "size": {
+          "width": 44,
+          "height": 44
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-05T14:54:20.684677+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-05T14:59:49.020761"
+}

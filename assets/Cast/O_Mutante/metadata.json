@@ -1,0 +1,36 @@
+{
+  "group_id": "60bc83a1-137e-432a-a7d7-7075d3db9748",
+  "states": [
+    {
+      "character": {
+        "id": "1e66f2b8-f7b5-4519-b836-a5a66f855b80",
+        "name": "Idle",
+        "prompt": "O Mutante:\n\nCaracter\u00edsticas F\u00edsicas: Criatura assim\u00e9trica modificada por experi\u00eancias, com bra\u00e7os ou membros desproporcionados e pequenos detalhes t\u00f3xicos/luminosos.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-03T20:49:53.607498+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-03T20:54:29.312060"
+}

@@ -1,0 +1,36 @@
+{
+  "group_id": "aafd1b3e-2690-41ee-898f-15ad08134ac7",
+  "states": [
+    {
+      "character": {
+        "id": "e4fb9658-4359-4779-8528-7c6dadcec458",
+        "name": "Idle",
+        "prompt": "O Guardi\u00e3o: Um aut\u00f3mato ou m\u00e1quina de seguran\u00e7a met\u00e1lica de alta tecnologia, com luzes LED vermelhas/azuis e defesas vis\u00edveis.",
+        "size": {
+          "width": 64,
+          "height": 64
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-05T14:43:34.446810+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-05T14:48:01.590517"
+}

@@ -1,0 +1,36 @@
+{
+  "group_id": "95f6aca2-bab0-4dea-9062-ed483ea2686d",
+  "states": [
+    {
+      "character": {
+        "id": "5a56bdfd-26c2-453b-abb9-42e11dc5b38d",
+        "name": "Idle",
+        "prompt": "O Fan\u00e1tico Corrompido: \nUm sobrevivente das zonas exteriores que sucumbiu \u00e0 loucura e agora protege o antagonista principal. Utiliza armadilhas espalhadas pelo ch\u00e3o para atrasar o jogador.",
+        "size": {
+          "width": 52,
+          "height": 52
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T13:45:15.010787+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T14:03:54.787954"
+}

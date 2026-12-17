@@ -1,0 +1,36 @@
+{
+  "group_id": "9984ed48-7f65-4e42-b5b1-3cb9839ab8c7",
+  "states": [
+    {
+      "character": {
+        "id": "791c7f11-d25c-4e2c-abd2-d45621e9eba6",
+        "name": "Idle",
+        "prompt": "O G\u00e1rgula Mutante (Inimigo A\u00e9reo / Exterior)\nAspeto F\u00edsico e Lore: Uma aberra\u00e7\u00e3o alada nascida nas zonas exteriores e florestais (Cap\u00edtulos 2\u20133), combinando ADN humano com tra\u00e7os de animais av\u00edcolas corrompidos.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T14:09:07.413717+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T14:13:27.033897"
+}

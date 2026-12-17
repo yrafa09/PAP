@@ -1,0 +1,36 @@
+{
+  "group_id": "0886277d-4d7a-441f-a31c-735308ae7992",
+  "states": [
+    {
+      "character": {
+        "id": "a7cfdecf-ce42-491d-9aad-73368a3eb29e",
+        "name": "Idle",
+        "prompt": "Ca\u00e7ador:\n\nCaracter\u00edsticas F\u00edsicas: Silhueta magra, atl\u00e9tica e ligeiramente curvada para a frente, bra\u00e7os compridos e postura pronta a saltar.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-03T20:34:30.141865+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-03T20:45:13.104743"
+}

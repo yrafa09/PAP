@@ -1,0 +1,36 @@
+{
+  "group_id": "e376fd6f-2004-436f-b528-7da48ab836cb",
+  "states": [
+    {
+      "character": {
+        "id": "6f8f5418-ac9f-49b6-b904-c39c18fe55b0",
+        "name": "Idle",
+        "prompt": "O Carteiro / Mensageiro Local: Um habitante que conhece todas as ruas e atalhos da cidade. No Cap\u00edtulo 1, ajuda-te a orientar pelo mapa; nos Cap\u00edtulos 4\u20135, entrega-te cartas perdidas que desbloqueiam miss\u00f5es secund\u00e1rias.",
+        "size": {
+          "width": 44,
+          "height": 44
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-11-16T15:22:04.194238+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-24T08:49:43.090674"
+}

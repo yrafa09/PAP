@@ -1,0 +1,36 @@
+{
+  "group_id": "f6c1470b-c664-4ece-83a5-70e9c1ce430e",
+  "states": [
+    {
+      "character": {
+        "id": "21dffcdd-caeb-448e-aab2-e39500f70f37",
+        "name": "Idle",
+        "prompt": "O Aut\u00f3mato de Defesa Pesada (O \"Enforcer\")\n\nAspeto e Mec\u00e2nica: Um rob\u00f4 human\u00f3ide bipedal blindado, com placas de metal industrial e uma metralhadora laser fixa num bra\u00e7o. \u00c9 um mini-boss ou inimigo de elite que obriga o jogador a usar cobertura.",
+        "size": {
+          "width": 64,
+          "height": 64
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T19:17:05.762584+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T19:20:32.268734"
+}

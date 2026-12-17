@@ -1,0 +1,397 @@
+[
+  {
+    "lead": "DIOGO — Hoje passei na farmácia. Uma mulher deu-me um papel e pediu-me que não o deixasse na carrinha. Mostro-te ao jantar. TOMÁS — Que carrinha? Diogo, estás bem? DIOGO — Estou. Anda ajudar-me com o estendal. Prometo que te conto tudo à mesa.",
+    "a": "Pedir ajuda ao Rui",
+    "b": "Falar primeiro com a Inês",
+    "faction": "Bairro",
+    "chapter": "1 · O Desaparecimento",
+    "name": "Bairro do Mirante",
+    "choice": "RUI — Vi o Diogo a meter a caixa no casaco. Posso dizer à Inês o que encontraste ou preferes falar com ela primeiro?",
+    "evidence": "Telemóvel de Diogo",
+    "cast": [
+      {
+        "hp": 45,
+        "name": "Diogo",
+        "role": "Civilian",
+        "id": "O_Tecnico"
+      },
+      {
+        "hp": 45,
+        "name": "Rui, o carteiro",
+        "role": "Civilian",
+        "id": "O_Carteiro_Mensageiro_Local"
+      },
+      {
+        "hp": 45,
+        "name": "Agente Inês",
+        "role": "Civilian",
+        "id": "O_Guarda_Municipal_Policia"
+      }
+    ],
+    "palette": "brick",
+    "document": "No telemóvel ficou uma mensagem por enviar. «Tomás, tirei uma caixa da carrinha da farmácia. Tinha nomes escritos por dentro. Se eu me atrasar, fala com o Rui.»"
+  },
+  {
+    "lead": "INÊS, NO RÁDIO — A dona da farmácia deixou a luz acesa para eu a encontrar. Vi uma carrinha da Vértice sair pelas traseiras. O Rui fica contigo no canal.",
+    "a": "Levar o recado",
+    "b": "Seguir o rasto da carrinha",
+    "faction": "Bairro",
+    "chapter": "2 · Os Primeiros Sinais",
+    "name": "Centro da cidade",
+    "choice": "Há uma lanterna acesa na montra. A dona pede que avises a família.",
+    "evidence": "Registo de entrega",
+    "cast": [
+      {
+        "hp": 35,
+        "name": "Infetado",
+        "role": "Rusher",
+        "id": "O_Infectado"
+      },
+      {
+        "hp": 36,
+        "name": "Sirene",
+        "role": "Summoner",
+        "id": "O_Grito_Sirene_Humana"
+      }
+    ],
+    "palette": "city",
+    "document": "Na guia de entrega, a palavra «devolução» tapa uma lista de nomes. A caixa e os seis passageiros seguiram para o Hospital de São Lázaro. Diogo escreveu ao lado: «Quem é a Rosa?»"
+  },
+  {
+    "lead": "TOMÁS — A Rosa fez a minha primeira bata da escola. Aqui está na lista como «material recolhido». Deixa ver para onde a levaram.",
+    "a": "Copiar os nomes para Inês",
+    "b": "Guardar a ficha para ti",
+    "faction": "Bairro",
+    "chapter": "2 · Os Primeiros Sinais",
+    "name": "Hospital de São Lázaro",
+    "choice": "A ficha também contém nomes de pacientes ainda desaparecidos.",
+    "evidence": "Ficha de transferência",
+    "cast": [
+      {
+        "hp": 70,
+        "name": "Blindado",
+        "role": "Armoured",
+        "id": "O_Blindado"
+      },
+      {
+        "hp": 53,
+        "name": "Mutante",
+        "role": "Rusher",
+        "id": "O_Mutante"
+      }
+    ],
+    "palette": "hospital",
+    "document": "A Rosa estava acordada e ainda pediu para ligar à filha. A Vértice transferiu-a para o posto florestal. Diogo assinou como auxiliar para seguir com a equipa."
+  },
+  {
+    "lead": "SILVA — Ouviste a voz a pedir socorro? É sempre a mesma frase. Vem de uma baliza, não de uma pessoa. O teu irmão deixou uma fita branca na que interessa.",
+    "a": "Partilhar a frequência",
+    "b": "Conservar o canal privado",
+    "faction": "Sobreviventes",
+    "chapter": "3 · Fora da Civilização",
+    "name": "Floresta da Caldeira",
+    "choice": "O caçador pede que deixes o canal de emergência aberto.",
+    "evidence": "Transmissor enterrado",
+    "cast": [
+      {
+        "hp": 45,
+        "name": "Silva, o caçador",
+        "role": "Civilian",
+        "id": "O_Cacador"
+      },
+      {
+        "hp": 48,
+        "name": "Espreitador",
+        "role": "Stalker",
+        "id": "O_Espreitador_Noturno"
+      },
+      {
+        "hp": 32,
+        "name": "Sombra",
+        "role": "Stalker",
+        "id": "A_sombra"
+      }
+    ],
+    "palette": "forest",
+    "document": "Entre gravações repetidas, ouve-se Diogo: «Os que tirei do hospital estão a caminho da barragem. Rosa, se me ouves, não respondas por esta frequência.»"
+  },
+  {
+    "lead": "MASCARADO — A Rosa chegou com os outros. Foi ela que reparou o pano da tenda. O teu irmão voltou pela estrada quando viu que faltavam dois nomes na lista.",
+    "a": "Entregar mantimentos",
+    "b": "Reservar para a viagem",
+    "faction": "Sobreviventes",
+    "chapter": "3 · Fora da Civilização",
+    "name": "Acampamento da barragem",
+    "choice": "Só há mantimentos para uma viagem. O acampamento pode ficar com os teus.",
+    "evidence": "Mapa de abastecimento",
+    "cast": [
+      {
+        "hp": 45,
+        "name": "O homem da máscara",
+        "role": "Trader",
+        "id": "O_Homem_da_Mascara"
+      }
+    ],
+    "palette": "camp",
+    "document": "A Vértice abastece a barragem pelo armazém industrial. Ao lado das rações, Diogo marcou uma remessa com dois nomes e a instrução «não abrir no acampamento»."
+  },
+  {
+    "lead": "LOPES — O encarregado viu os dois homens dentro da remessa e travou a linha. Sabes o que a direção chamou a isso? Uma falha no turno.",
+    "a": "Entregar a gravação",
+    "b": "Reter a gravação como prova",
+    "faction": "Sobreviventes",
+    "chapter": "4 · O Segredo Industrial",
+    "name": "Zona industrial",
+    "choice": "O técnico pede que leves a gravação à família do encarregado.",
+    "evidence": "Diário do turno",
+    "cast": [
+      {
+        "hp": 45,
+        "name": "Lopes, manutenção",
+        "role": "Trader",
+        "id": "O_Tecnico_de_Manutencao"
+      },
+      {
+        "hp": 60,
+        "name": "Engenheiro corrompido",
+        "role": "Trapper",
+        "id": "O_Engenheiro_Corrompido"
+      },
+      {
+        "hp": 78,
+        "name": "Bruto de corrente",
+        "role": "Duelist",
+        "id": "O_Bruto_de_Corrente"
+      },
+      {
+        "hp": 190,
+        "name": "O Açougueiro",
+        "role": "BossCharge",
+        "id": "O_Acougueiro"
+      }
+    ],
+    "palette": "industry",
+    "document": "O encarregado abriu a saída de serviço antes de ser atingido. Diogo levou os dois homens para o túnel do metro. A direção mandou fechar o escoamento com gente lá dentro."
+  },
+  {
+    "lead": "TOMÁS — Os riscos brancos nas paredes são do Diogo. Usávamos estes sinais para voltar a casa quando o nosso pai nos mandava buscar pão.",
+    "a": "Assinalar uma saída segura",
+    "b": "Selar o acesso à fuga",
+    "faction": "Sobreviventes",
+    "chapter": "5 · Debaixo da Cidade",
+    "name": "Metro e túneis",
+    "choice": "O túnel lateral ainda dá passagem às famílias da superfície.",
+    "evidence": "Planta do metro",
+    "cast": [
+      {
+        "hp": 54,
+        "name": "Infetado de lodo",
+        "role": "Spitter",
+        "id": "O_Infectado_de_Lodo"
+      },
+      {
+        "hp": 62,
+        "name": "Infetado lamacento",
+        "role": "Trapper",
+        "id": "O_Infectado_Lamacento"
+      },
+      {
+        "hp": 138,
+        "name": "Serpente de Cobre",
+        "role": "BossPulse",
+        "id": "A_Serpente_de_Cobre"
+      }
+    ],
+    "palette": "metro",
+    "document": "Os riscos contornam a zona inundada e acabam na cidade evacuada. A equipa do metro anotou três pessoas no último vagão, mas o relatório oficial diz «nenhum passageiro»."
+  },
+  {
+    "lead": "RUI, NO RÁDIO — Ainda há roupa a secar. A Rosa quer saber se a filha saiu daqui. Procura a lista da carrinha antes que fechem a estrada outra vez.",
+    "a": "Divulgar com nomes ocultos",
+    "b": "Enviar só à agente Inês",
+    "faction": "Bairro",
+    "chapter": "6 · A Cidade Perdida",
+    "name": "Cidade evacuada",
+    "choice": "INÊS, NO RÁDIO — Posso publicar a lista sem nomes. A Rosa quer encontrar a filha, mas não sabemos quem está a ler.",
+    "evidence": "Lista de moradores",
+    "cast": [
+      {
+        "hp": 65,
+        "name": "Gárgula Mutante",
+        "role": "Duelist",
+        "id": "O_Gargula_Mutante"
+      },
+      {
+        "hp": 149,
+        "name": "Colosso de Entulho",
+        "role": "BossShield",
+        "id": "O_Colosso_de_Entulho_Golem"
+      }
+    ],
+    "palette": "evacuated",
+    "document": "A filha da Rosa saiu com os últimos moradores. Diogo conduziu a carrinha e passou pelo posto da montanha. Um guarda assinou a entrada, mas nunca assinou a saída."
+  },
+  {
+    "lead": "ALTIFALANTE — Desde a entrada em vigor da Operação Silêncio, qualquer pedido de socorro deve ser encaminhado para a Vértice. Não utilize frequências civis.",
+    "a": "Quebrar o embargo",
+    "b": "Negociar com a chefia",
+    "faction": "Vértice",
+    "chapter": "7 · Operação Silêncio",
+    "name": "Instalação da montanha",
+    "choice": "O terminal aceita enviar a ordem ao público ou à chefia da instalação.",
+    "evidence": "Ordem Silêncio",
+    "cast": [
+      {
+        "hp": 75,
+        "name": "Fanático corrompido",
+        "role": "Duelist",
+        "id": "O_Fanatico_Corrompido"
+      },
+      {
+        "hp": 165,
+        "name": "Autómato de Defesa Pesada",
+        "role": "BossSniper",
+        "id": "O_Automato_de_Defesa_Pesada"
+      }
+    ],
+    "palette": "military",
+    "document": "A Operação Silêncio cortou as frequências de emergência. Duração autorizada: três dias. Ao décimo primeiro dia, a direção usou a mesma ordem para impedir a evacuação do laboratório."
+  },
+  {
+    "lead": "BEATRIZ — O Diogo ouviu a Leonor pelo intercomunicador. Toda a gente aqui lhe chamava 07. Ele disse-lhe o nome dela antes de lhe pedir que abrisse a primeira porta.",
+    "a": "Retirar a cientista primeiro",
+    "b": "Copiar primeiro o protocolo",
+    "faction": "Vértice",
+    "chapter": "8 · Experiência 07",
+    "name": "Laboratório subterrâneo",
+    "choice": "A cientista pede que abras a cela antes de copiar os dados.",
+    "evidence": "Protocolo 07",
+    "cast": [
+      {
+        "hp": 45,
+        "name": "Dra. Beatriz",
+        "role": "Civilian",
+        "id": "O_Cientista_Prisioneiro"
+      },
+      {
+        "hp": 175,
+        "name": "Hidra de Cabos",
+        "role": "BossPulse",
+        "id": "A_Hidra_de_Cabos"
+      }
+    ],
+    "palette": "lab",
+    "document": "A experiência ainda podia ser interrompida. A Beatriz pediu autorização para desligar 07 da rede. O pedido voltou com uma nota: manter ligada até terminar o ensaio."
+  },
+  {
+    "lead": "LEONOR, 07 — O Diogo prometeu que voltava pela fita. Está presa ao meu pulso. Desliga a cadeira e leva-a. Quero que ouçam a minha voz, não o número.",
+    "a": "Gravar o testemunho de 07",
+    "b": "Proteger a identidade de 07",
+    "faction": "Sobreviventes",
+    "chapter": "8 · Experiência 07",
+    "name": "Laboratório após contenção",
+    "choice": "LEONOR — Se passares a fita, quero que ouçam o que eu disse. Podes tirar o meu nome antes de a pôr no ar.",
+    "evidence": "Pulso de telemetria",
+    "cast": [
+      {
+        "hp": 220,
+        "name": "A Experiência 07",
+        "role": "BossPulse",
+        "id": "A_Experiencia_07"
+      },
+      {
+        "hp": 77,
+        "name": "Cobaia de energia",
+        "role": "Trapper",
+        "id": "O_Corrompido_de_Energia_Cobaia"
+      },
+      {
+        "hp": 168,
+        "name": "Beemote Químico",
+        "role": "BossCharge",
+        "id": "O_Beemote_Quimico"
+      }
+    ],
+    "palette": "containment",
+    "document": "Antes de partir, Diogo deixou uma gravação. A caixa da farmácia pertencia ao lote do primeiro ensaio. Ele vai à Zona Zero procurar a prova de que a direção voltou a usá-lo."
+  },
+  {
+    "lead": "DIOGO, NA GRAVAÇÃO — Se chegaste aqui, olha para as datas. Primeiro disseram que foi um acidente. Depois pediram exatamente o mesmo lote.",
+    "a": "Entregar pelos canais civis",
+    "b": "Aceitar o corredor da Vértice",
+    "faction": "Sobreviventes",
+    "chapter": "9 · Zona Zero",
+    "name": "Zona Zero",
+    "choice": "Os sobreviventes querem a amostra. A Vértice oferece um corredor de evacuação.",
+    "evidence": "Amostra indexada",
+    "cast": [
+      {
+        "hp": 82,
+        "name": "Mutante de Ácido",
+        "role": "Spitter",
+        "id": "O_Mutante_de_Acido"
+      },
+      {
+        "hp": 220,
+        "name": "Titã de Carne",
+        "role": "BossCharge",
+        "id": "O_Tita_de_Carne"
+      }
+    ],
+    "palette": "zero",
+    "document": "O número da caixa do bairro coincide com a amostra. O lote foi usado depois da ordem de destruição. A autorização original está arquivada na sede."
+  },
+  {
+    "lead": "GUARDIÃO — Eu fechei a estrada quando faltava oxigénio no hospital. A direção alargou o perímetro enquanto ainda andávamos a tirar famílias. Mostra-me onde trocaram a ordem.",
+    "a": "Pedir que testemunhe",
+    "b": "Oferecer um acordo à Vértice",
+    "faction": "Vértice",
+    "chapter": "9 · Zona Zero",
+    "name": "Sede da Fundação Vértice",
+    "choice": "O Guardião aceita ordenar a saída das equipas se tiveres como mostrar a alteração da ordem.",
+    "evidence": "Autorização da direção",
+    "cast": [
+      {
+        "hp": 250,
+        "name": "O Guardião",
+        "role": "BossShield",
+        "id": "O_Guardiao"
+      }
+    ],
+    "palette": "hq",
+    "document": "A primeira assinatura autorizava proteger o hospital. A segunda manteve moradores dentro do perímetro para o novo ensaio. O Guardião não assinou essa alteração."
+  },
+  {
+    "lead": "DIOGO, NO RÁDIO — Tomás? Tentei deixar-te a caixa e fazer o resto sozinho. Não faço ideia em que momento achei que isso ia correr bem.",
+    "a": "Abrir o corredor aos restantes",
+    "b": "Concentrar a saída no Diogo",
+    "faction": "Bairro",
+    "chapter": "10 · A Verdade",
+    "name": "Complexo da origem",
+    "choice": "DIOGO — Há mais gente atrás da última porta. Se a abrirmos, o Executor ouve-nos. Se a deixarmos fechada, saímos só nós.",
+    "evidence": "Arquivo original",
+    "cast": [],
+    "palette": "origin",
+    "document": "As guias, a amostra e a ordem assinada provam o segundo ensaio. O arquivo também tem os nomes de quem continua preso. A antena de extração é a última saída para a prova."
+  },
+  {
+    "lead": "EXECUTOR — A transmissão fica registada com o teu nome. Se desligarmos a antena, ainda tenho dois lugares para vocês. DIOGO — Desta vez não quero que ninguém fique atrás.",
+    "a": "",
+    "b": "",
+    "faction": "Bairro",
+    "chapter": "10 · A Verdade",
+    "name": "Plataforma de extração",
+    "choice": "",
+    "evidence": "A última frequência",
+    "cast": [
+      {
+        "hp": 275,
+        "name": "O Executor",
+        "role": "BossSniper",
+        "id": "O_Executor"
+      }
+    ],
+    "palette": "final",
+    "document": "Tomás afina a antena pela mesma frequência que usava no bairro. O arquivo está pronto. As vozes e os nomes que conseguiu reunir vão determinar o que o mundo ouve."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "group_id": "d98fe551-9407-4342-97ce-534929a136ef",
+  "states": [
+    {
+      "character": {
+        "id": "53db66b0-5d68-4356-9f9a-8efbe86a0e79",
+        "name": "Idle",
+        "prompt": "O Mutante de \u00c1cido (Inimigo de Proj\u00e9teis)\nAspeto F\u00edsico e Lore: Uma criatura volumosa com gl\u00e2ndulas inchadas nos ombros e bra\u00e7os, capazes de acumular fluidos corrosivos.",
+        "size": {
+          "width": 56,
+          "height": 56
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T13:59:40.825405+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T14:04:08.738535"
+}

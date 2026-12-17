@@ -1,0 +1,35 @@
+{
+  "group_id": "d3a681da-43ed-4f51-8550-55fdaf92b593",
+  "states": [
+    {
+      "character": {
+        "id": "77ce278d-1a7f-45a2-bc67-42ae1144a909",
+        "name": "Idle",
+        "prompt": "O Infectado Lamacento (Inimigo de P\u00e2ntano / Esgoto)\n\nConceito: Uma criatura coberta por lodo qu\u00edmico e res\u00edduos t\u00f3xicos das zonas subterr\u00e2neas.",
+        "size": {
+          "width": 52,
+          "height": 52
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T19:13:03.248696+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T19:20:21.192165"
+}

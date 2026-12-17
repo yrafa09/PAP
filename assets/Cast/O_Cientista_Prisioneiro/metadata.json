@@ -1,0 +1,36 @@
+{
+  "group_id": "823e6c45-25af-4328-9e3e-89dddbc8f361",
+  "states": [
+    {
+      "character": {
+        "id": "474ac54f-7e9f-4a0e-ab66-1efe408d1b63",
+        "name": "Idle",
+        "prompt": "O Cientista Prisioneiro: Um trabalhador da instala\u00e7\u00e3o tecnol\u00f3gica que foi trancado pelo pr\u00f3prio laborat\u00f3rio por tentar expor a verdade. Se o ajudas, ele desbloqueia portas eletr\u00f3nicas avan\u00e7adas sem precisares de gastar cart\u00f5es de acesso.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T19:07:53.706094+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T19:11:42.338289"
+}

@@ -1,0 +1,36 @@
+{
+  "group_id": "f8433996-00c1-4523-b0b6-b031c2c2bd43",
+  "states": [
+    {
+      "character": {
+        "id": "066d25de-1334-4a05-a798-cbe80efe38c3",
+        "name": "Idle",
+        "prompt": "O Guarda Municipal / Pol\u00edcia Local: O \u00fanico agente da autoridade da pequena cidade. Tenta manter a ordem durante o evento disruptivo do Cap\u00edtulo 1 e, mais tarde, fornece-te a tua primeira arma de fogo ou muni\u00e7\u00f5es.",
+        "size": {
+          "width": 44,
+          "height": 44
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-16T15:23:53.224869+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-24T08:49:49.282078"
+}

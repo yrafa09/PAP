@@ -1,0 +1,36 @@
+{
+  "group_id": "34e1a139-7fd6-4d88-9e3b-99737fcc9823",
+  "states": [
+    {
+      "character": {
+        "id": "54cc45a6-1243-48e1-970b-6e43a18c3fd8",
+        "name": "Idle",
+        "prompt": "O Homem da M\u00e1scara :\nAspeto Geral e Silhueta: \u00c9 uma figura human\u00f3ide com uma silhueta quase id\u00eantica \u00e0 do pr\u00f3prio protagonista, refletindo o conceito de que ele \u00e9 o \"espelho\" do jogador.   Vestu\u00e1rio: Usa um casaco escuro , mas visivelmente desgastado e marcado por combates e pelo tempo.   A M\u00e1scara: O seu elemento visual mais distintivo \u00e9 uma m\u00e1scara lisa, opaca e enigm\u00e1tica que oculta por completo o seu rosto, sem quaisquer tra\u00e7os ou express\u00f5es faciais vis\u00edveis.   Postura e Movimentos: Possui uma postura \u00e1gil e focada em combate t\u00e1tico, imitando e antecipando os movimentos do jogador durante a luta. ",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-05T14:38:18.457138+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-05T14:43:42.022112"
+}

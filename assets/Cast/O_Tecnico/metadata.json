@@ -1,0 +1,36 @@
+{
+  "group_id": "cce51744-4851-47f7-8be5-693ad1fb19e6",
+  "states": [
+    {
+      "character": {
+        "id": "0c185dd1-2c99-446e-889c-c179ff7597cd",
+        "name": "Idle",
+        "prompt": "O T\u00e9cnico (O arqu\u00e9tipo mais recomendado e alinhado com o teu curso de TGPSI):Caracter\u00edsticas: Possui fortes conhecimentos em inform\u00e1tica e tecnologia.   Mec\u00e2nicas de Jogo: Em vez de depender apenas do combate, utiliza a l\u00f3gica para hackear portas, reparar m\u00e1quinas, abrir sistemas de seguran\u00e7a, desligar c\u00e2maras e contornar obst\u00e1culos tecnol\u00f3gicos.\nO personagem \u00e9 em 2D pixelado para um jogo topdown\n",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-03T20:13:11.306083+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-03T20:16:19.395105"
+}

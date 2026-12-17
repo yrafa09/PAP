@@ -1,0 +1,36 @@
+{
+  "group_id": "e2751cff-57dd-4fa3-81b7-def03d0a7995",
+  "states": [
+    {
+      "character": {
+        "id": "1092f5c7-6ecc-4073-92eb-105f4fd2668f",
+        "name": "Idle",
+        "prompt": "A Experi\u00eancia 07: Uma monstruosidade biol\u00f3gica de grande escala, com tent\u00e1culos ou m\u00faltiplos focos de infe\u00e7\u00e3o e um n\u00facleo central exposto.",
+        "size": {
+          "width": 64,
+          "height": 64
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-03T21:01:22.111363+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-03T21:06:27.730522"
+}

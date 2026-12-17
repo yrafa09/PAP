@@ -1,0 +1,36 @@
+{
+  "group_id": "0266cba1-ba5a-4e2a-8b31-20c5ea07d9e7",
+  "states": [
+    {
+      "character": {
+        "id": "ff5ca71f-2382-4d8e-ba21-3e3b028ac69a",
+        "name": "Idle",
+        "prompt": "O Tit\u00e3 de Carne e Ferro (Aglomerado Final)\nConceito e Aspeto: Um monstro b\u00edpede de propor\u00e7\u00f5es descomunais encontrado nas zonas finais de consequ\u00eancias (Cap\u00edtulos 8\u20139). Um dos seus bra\u00e7os \u00e9 uma massa muscular deformada e o outro \u00e9 um bra\u00e7o mec\u00e2nico industrial de guindaste arrancado da f\u00e1brica.",
+        "size": {
+          "width": 64,
+          "height": 64
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-16T15:04:40.773441+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-24T08:49:23.570585"
+}

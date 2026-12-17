@@ -1,0 +1,36 @@
+{
+  "group_id": "34c5d5fc-495e-4991-97a0-619f7a7bd3ad",
+  "states": [
+    {
+      "character": {
+        "id": "67cad60a-7afa-43f2-a8f5-b19cef9d4e48",
+        "name": "Idle",
+        "prompt": "O Corrompido de Energia (Cobaia El\u00e9trica): Um antigo sujeito de testes do laborat\u00f3rio com el\u00e9trodos e baterias cravados no corpo. Carrega-se periodicamente com eletricidade est\u00e1tica, libertando um pulso el\u00e9trico \u00e0 sua volta que paralisa o jogador por um instante e desativa temporariamente equipamentos eletr\u00f3nicos.",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-19T11:01:29.919916+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-24T08:50:19.041515"
+}

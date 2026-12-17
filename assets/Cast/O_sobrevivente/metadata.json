@@ -1,0 +1,36 @@
+{
+  "group_id": "49b91b3a-56ba-4453-a756-5d1fdd7eecf1",
+  "states": [
+    {
+      "character": {
+        "id": "d98a6ce5-18ff-4a17-94b3-c383944c8bae",
+        "name": "Idle",
+        "prompt": "Eu quero um personagem principal em que a ideia \u00e9 que o personagem tenha uma camisola branca e quero que essa camisola esteja suja, quero que ele tenha o cabelo para o lado e que ele tenha umas cal\u00e7as azuis.\nO personagem \u00e9 em 2d pixelizado e para um jogo top-down",
+        "size": {
+          "width": 48,
+          "height": 48
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-03T20:25:26.448712+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-03T20:28:41.811093"
+}

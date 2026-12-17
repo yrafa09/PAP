@@ -1,0 +1,36 @@
+{
+  "group_id": "3fb3dd80-d2a1-4f5b-af09-882e4bb9a206",
+  "states": [
+    {
+      "character": {
+        "id": "3dea37ae-fa90-4415-8225-f626e57950e9",
+        "name": "Idle",
+        "prompt": "Executor:\n\nCaracter\u00edsticas F\u00edsicas: Inimigo de elite de estatura alta, farda militar ou de seguran\u00e7a danificada, empunhando uma arma pesada vis\u00edvel no sprite.",
+        "size": {
+          "width": 56,
+          "height": 56
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-05T14:48:58.554804+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-05T14:51:43.785175"
+}
