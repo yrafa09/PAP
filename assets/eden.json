@@ -1,0 +1,167 @@
+[
+  {
+    "chapter_number": 1,
+    "chapter_title": "O Silêncio",
+    "name": "Arouca · Casa dos Ferreira",
+    "evidence": "Telemóvel de Inês",
+    "lead": "MANEL — A Inês afinava essa antena melhor do que eu. Tenho fio no estendal. DIOGO — Quando foi a última vez que a viste? MANEL — Hoje vamos pôr o rádio a dar. Anda, antes que a chuva volte.",
+    "document": "Inês guardou um mapa dos transportes da NOVAGEN no telemóvel. A última carrinha aparece em São João da Madeira. Junto ao destino, escreveu o nome de Tiago Sousa.",
+    "choice": "JOAQUIM — Reconheço essa carrinha. Posso avisar a médica por rádio ou guardo silêncio. Se nós ouvimos, a Guarda também ouve.",
+    "a": "Avisar Mariana",
+    "b": "Poupar o canal"
+  },
+  {
+    "chapter_number": 2,
+    "chapter_title": "Rostos Desconhecidos",
+    "name": "São João da Madeira · Rua da Farmácia",
+    "evidence": "Guia de transporte",
+    "lead": "MARIANA — A farmácia ainda tem material. Se a Guarda perguntar, diz que ficou tudo estragado. Eu ponho os pensos no bolso e tu levas a guia.",
+    "document": "A guia chama «material devolvido» a seis pessoas, incluindo Tiago. A carrinha saiu às 18h40. O destino era a enfermaria da Feira.",
+    "choice": "MARIANA — A Catarina espera notícias do irmão. Posso entregar-lhe a cópia, mas o nome dela fica associado à nossa rede.",
+    "a": "Entregar uma cópia",
+    "b": "Guardar a guia"
+  },
+  {
+    "chapter_number": 3,
+    "chapter_title": "As Luzes de Emergência",
+    "name": "Hospital de Vale do Uíma",
+    "evidence": "Livro de admissões",
+    "lead": "MARIANA — Passei seis anos a escolher quem tinha cama. Hoje querem que escolha quem merece saber a verdade. Vê a hora da entrada do Tiago.",
+    "document": "Tiago deu entrada às 18h25. A hora antecede a saída registada. A assinatura de Inês autorizou a transferência, mas o código foi introduzido num terminal da Guarda.",
+    "choice": "MARIANA — Enviamos os nomes à Catarina ou só as horas? Ela merece saber. Os doentes também merecem algum sossego.",
+    "a": "Enviar os nomes",
+    "b": "Enviar só as horas"
+  },
+  {
+    "chapter_number": 3,
+    "chapter_title": "As Luzes de Emergência",
+    "name": "Posto da Guarda do Souto",
+    "evidence": "Livro de ordens",
+    "lead": "ANTÓNIO — Quando as estradas abriram, três aldeias ficaram sem comida. Fechei a quarta. Ainda me lembro do nome de quem deixei do lado de fora.",
+    "document": "António mandou abrir um corredor de evacuação. Uma ordem posterior fechou-o para preservar uma remessa comercial da NOVAGEN.",
+    "choice": "ANTÓNIO — Se divulgares a ordem já, os meus homens abandonam o posto. Deixa-me tirar a população primeiro.",
+    "a": "Dar-lhe tempo",
+    "b": "Difundir já a ordem"
+  },
+  {
+    "chapter_number": 4,
+    "chapter_title": "Fantasmas do Passado",
+    "name": "Oliveira de Azeméis · Acampamento",
+    "evidence": "Lista dos evacuados",
+    "lead": "GONÇALO — Sabes se o mar cheira mesmo a sal? O Manel diz que sim, mas ele também diz que solda com uma torradeira.",
+    "document": "Tiago chegou ao acampamento. Há um casaco com o seu nome junto à fogueira. A coluna levou-o para a oficina antes do amanhecer.",
+    "choice": "GONÇALO — Temos mantimentos para uma noite. Se deixares parte aqui, consigo levar as crianças até à oficina.",
+    "a": "Partilhar mantimentos",
+    "b": "Guardar mantimentos"
+  },
+  {
+    "chapter_number": 4,
+    "chapter_title": "Fantasmas do Passado",
+    "name": "Oliveira de Azeméis · Oficina",
+    "evidence": "Gravação da oficina",
+    "lead": "MANEL — Lembras-te do fio que te dei? Tirei-o do rádio do Tiago. A Guarda prometeu trazer-mo se eu lhes dissesse em que canal estava a Inês. Eu disse. Sempre achei que ia ter tempo de te contar.",
+    "document": "Manel admitiu ter indicado a frequência da Inês. Os registos da oficina mostram que a promessa era falsa. A última voz de Tiago vem da Estação 17.",
+    "choice": "MANEL — Dou-te o gravador. Se o Tiago me ouvir, quero que saiba pela minha boca.",
+    "a": "Levar a gravação ao Tiago",
+    "b": "Guardar o canal em segredo"
+  },
+  {
+    "chapter_number": 5,
+    "chapter_title": "A Estação 17",
+    "name": "Serra da Freita · Túnel técnico",
+    "evidence": "Planta da Estação 17",
+    "lead": "DIOGO — Três notas. A Inês usava-as para me dizer que tinha chegado bem. Aqui alguém gravou o sinal num repetidor.",
+    "document": "Os riscos no túnel levam a um repetidor. A emissão de Inês é recente, mas alguém reencaminhou o sinal para ocultar o local de origem.",
+    "choice": "GONÇALO — Posso marcar a passagem para as famílias. Depois de a marcarmos, também a Guarda a consegue seguir.",
+    "a": "Marcar a passagem",
+    "b": "Ocultar a passagem"
+  },
+  {
+    "chapter_number": 5,
+    "chapter_title": "A Estação 17",
+    "name": "Serra da Freita · Posto de escuta",
+    "evidence": "Lista do repetidor",
+    "lead": "INÊS, NO RÁDIO — Ainda cá estou. A estação só repete o que lhe dão. Se ouvirem a minha voz a pedir que entreguem o equipamento à Guarda, fui gravada.",
+    "document": "A NOVAGEN usou o repetidor para publicar boletins que escondiam transferências. Inês enviou cópias para uma rede de comunidades.",
+    "choice": "CATARINA — Tenho duas pessoas no terreno. Se der o nome delas em antena, a Guarda chega primeiro. Posso levar só os papéis.",
+    "a": "Ocultar os nomes",
+    "b": "Identificar a rede"
+  },
+  {
+    "chapter_number": 6,
+    "chapter_title": "Entre Amigos e Inimigos",
+    "name": "Comunidades · Posto de controlo",
+    "evidence": "Ordem de quarentena",
+    "lead": "ANTÓNIO — Posso garantir remédios amanhã se controlar quem os recebe. Se soltar tudo hoje, a primeira aldeia forte fica com o stock.",
+    "document": "Concelhos sem representação ficaram sem acesso ao tratamento. O posto conservou uma cópia dos critérios e da lista de entregas recusadas.",
+    "choice": "ANTÓNIO — Confias que a rede consiga repartir isto antes de acabar? Posso deixar passar a carrinha se assinares comigo.",
+    "a": "Entregar à rede",
+    "b": "Aceitar escolta da Guarda"
+  },
+  {
+    "chapter_number": 6,
+    "chapter_title": "Entre Amigos e Inimigos",
+    "name": "Comunidades · Laboratório provisório",
+    "evidence": "Caderno de Fernando",
+    "lead": "FERNANDO — A Inês fechou o ensaio. Eu voltei a abri-lo. Disse a mim próprio que era só mais uma semana. Uma semana dá para muita desculpa.",
+    "document": "Fernando registou o risco antes do colapso. A administração manteve o ensaio para cumprir um contrato de fornecimento e apagou esse aviso do relatório.",
+    "choice": "FERNANDO — Leva o caderno. Só te peço que abras a saída de serviço antes. Ainda está lá gente.",
+    "a": "Abrir a saída de serviço",
+    "b": "Levar o caderno primeiro"
+  },
+  {
+    "chapter_number": 7,
+    "chapter_title": "Projeto Éden",
+    "name": "Vila Nova de Gaia · Ala clínica",
+    "evidence": "Fita da Leonor",
+    "lead": "LEONOR — O meu nome é Leonor. A NOVAGEN escrevia zero sete para caber na etiqueta. Se levares a fita, tira os nomes dos outros.",
+    "document": "O testemunho de Leonor confirma que houve transferências sem consentimento. Inês escondeu a fita original na ala quando percebeu que a instituição ia destruí-la.",
+    "choice": "LEONOR — Deixa a minha voz na fita. Os outros escolhem se querem a deles lá.",
+    "a": "Proteger os nomes na fita",
+    "b": "Entregar o original integral"
+  },
+  {
+    "chapter_number": 7,
+    "chapter_title": "Projeto Éden",
+    "name": "Vila Nova de Gaia · Arquivo do Éden",
+    "evidence": "Registo do Projeto Éden",
+    "lead": "INÊS, NA GRAVAÇÃO — Há uma hipótese de atrasar a infeção. Ainda faltam provas. Se alguém disser que já tem uma cura, está a vender-te qualquer coisa.",
+    "document": "Os registos sustentam uma hipótese de tratamento. A administração preparou contratos de exclusividade antes de confirmar os resultados.",
+    "choice": "MARIANA — As comunidades querem a investigação. A Guarda oferece uma evacuação imediata, mas quer ficar com o arquivo.",
+    "a": "Confiar os dados à rede",
+    "b": "Aceitar a evacuação"
+  },
+  {
+    "chapter_number": 7,
+    "chapter_title": "Projeto Éden",
+    "name": "Vila Nova de Gaia · Sede da NOVAGEN",
+    "evidence": "Ordem original",
+    "lead": "ANTÓNIO — O meu nome está aí. Quero que leias a folha toda. A ordem que assinei termina onde começa a que usaram.",
+    "document": "A cópia original confirma que a NOVAGEN alterou a ordem militar. A Guarda manteve o bloqueio mesmo depois de saber da alteração.",
+    "choice": "ANTÓNIO — Se mandares isso para fora, perco o comando. Se me entregares os dados, consigo abrir o corredor hoje.",
+    "a": "Publicar a ordem completa",
+    "b": "Entregar os dados à Guarda"
+  },
+  {
+    "chapter_number": 8,
+    "chapter_title": "O Último Sinal",
+    "name": "Porto · Central de comunicações",
+    "evidence": "Cópia de Inês",
+    "lead": "INÊS, NO RÁDIO — Cheguei à central. Antes de entrares, lembra-te de como a mãe dizia que duas pessoas chegam para pôr a mesa. Para isto, precisamos de mais.",
+    "document": "Inês preparou um protocolo de envio para estações locais e internacionais. O emissor precisa de um circuito completo e de alguém que espere pela confirmação.",
+    "choice": "INÊS — Podemos sair os dois. Ou abrimos a última porta e esperamos até toda a gente passar.",
+    "a": "Abrir a última porta",
+    "b": "Sair com Inês"
+  },
+  {
+    "chapter_number": 8,
+    "chapter_title": "O Último Sinal",
+    "name": "Porto · Antena do Douro",
+    "evidence": "Dossiê de transmissão",
+    "lead": "INÊS — Estou a ouvir respostas de Gaia e da outra margem. DIOGO — Então abre o canal. Se alguém me perguntar pelos tomates, sabes o que responder.",
+    "document": "O emissor está pronto. Chega à antena para fechar a viagem. O que sai no ar depende das provas guardadas e das pessoas que ainda respondem ao canal.",
+    "choice": "",
+    "a": "",
+    "b": ""
+  }
+]

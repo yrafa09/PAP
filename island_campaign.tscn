@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dev3da1fre2xa" path="res://scripts/island_campaign.gd" id="1"]
+
+[node name="IslandCampaign" type="Node2D" unique_id=111476870]
+script = ExtResource("1")
+standalone = true

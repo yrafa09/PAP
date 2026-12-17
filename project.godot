@@ -1,0 +1,48 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="A Bruma — Projeto Origem"
+config/version="0.17.5"
+run/main_scene="res://campaign.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="res://assets/radio-icon.png"
+
+[display]
+
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/vsync/vsync_mode=0
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[layer_names]
+
+2d_physics/layer_1="Cenário"
+2d_physics/layer_2="Personagens"
+2d_physics/layer_3="Objetos móveis"
+
+[physics]
+
+common/physics_interpolation=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.04, 0.07, 0.08, 1)

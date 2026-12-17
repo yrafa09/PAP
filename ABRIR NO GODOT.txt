@@ -1,0 +1,10 @@
+A BRUMA 0.17.5 — PROJETO EDITÁVEL
+
+1. Extrai o ZIP inteiro para uma pasta local.
+2. No Gestor de Projetos do Godot 4.6, escolhe Importar e seleciona project.godot nesta pasta.
+3. Aguarda a importação dos recursos. Abre as cenas ou os scripts e usa F5 para testar.
+
+Cenas e configuração na raiz, código em scripts e imagens, sons e dados em assets.
+Na pasta «A Bruma - Jogabilidade» está a versão Windows já compilada. As alterações no editor são testadas com F5. Para gerar uma nova versão Windows, cria uma predefinição de exportação Windows Desktop no Godot e instala os modelos de exportação da mesma versão.
+
+Este projeto foi recuperado da exportação do jogo. A estrutura original do projeto e as versões mestre de alguns recursos podem diferir dos ficheiros recuperados. O ficheiro gdre_export.log regista as conversões.

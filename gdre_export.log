@@ -1,0 +1,36 @@
+GDRE Tools v2.7.4
+Windows 10.0.26100, headless
+Opening file: C:/Users/Rafael/Desktop/A Bruma -Versão Original(Diogo) e Atualizado- Windows/A Bruma -Versão Original(Diogo) e Atualizado- Windows/A Bruma.pck
+Loaded 1760 imported files
+Detected Engine Version: 4.6.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Successfully loaded PCK!
+Version: 4.6.0
+Verified 3563 files, no errors detected!
+Extracted 3563 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     26
+Scripts not decompiled:                 0
+Imported resources for export session:  1760
+Successfully converted:                 1760
+Lossy:                                  1442
+Rewrote metadata:                       1731
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.6.0 to edit the project.
+
+*******************************************************************************
+
+Recovery finished in 00m14s

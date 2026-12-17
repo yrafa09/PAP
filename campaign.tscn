@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cn0fjsyjiq7mv" path="res://scripts/campaign.gd" id="1"]
+[ext_resource type="Script" uid="uid://dx1ixnc8g5fpr" path="res://scripts/physics_tuning.gd" id="2"]
+[ext_resource type="Script" uid="uid://dmfbs6j76rbic" path="res://scripts/campaign_terrain.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_physics"]
+script = ExtResource("2")
+
+[node name="Campaign" type="Node2D" unique_id=461604534]
+script = ExtResource("1")
+physics_tuning = SubResource("Resource_physics")
+
+[node name="Terrain" type="Node2D" parent="." unique_id=1702452838]
+z_index = -3
+script = ExtResource("3")
+
+[node name="Actors" type="Node2D" parent="." unique_id=1078137098]
+y_sort_enabled = true
+
+[node name="Atmosphere" type="CanvasModulate" parent="." unique_id=1128065276]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=2071347898]

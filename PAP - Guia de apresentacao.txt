@@ -1,0 +1,49 @@
+A BRUMA — GUIA RÁPIDO PARA A APRESENTAÇÃO DA PAP
+
+OBJETIVO DA DEMONSTRAÇÃO
+
+Mostrar em poucos minutos que o projeto tem uma identidade própria, uma narrativa completa,
+vários sistemas jogáveis e uma base técnica preparada para continuar a ser desenvolvida.
+
+ORDEM RECOMENDADA
+
+1. Abrir «Demo PAP» no menu inicial.
+2. Usar «Arouca · cerca de 8–12 min» para mostrar:
+   - exploração top-down e navegação por mapa;
+   - objetivo contextual e interação com personagens;
+   - investigação através de documentos, rádio e pistas;
+   - combate com ataque, aparar, esquiva, stamina e feedback visual.
+3. Voltar ao menu e abrir «Ensaio de apresentação».
+4. Usar «Galerias · explorar o centro comercial» para mostrar o cenário abandonado.
+5. Usar «Galerias · demonstrar o lockpick» para mostrar a interação de tempo certo:
+   o ponteiro move-se sozinho e o jogador confirma apenas no momento correto.
+6. Mostrar «Cais · mantimentos partilhados» e «Cais · mantimentos guardados»
+   para provar que as decisões alteram o resultado narrativo.
+7. Abrir «Conquistas» e «Mochila» para mostrar progressão, colecionáveis e finais.
+
+PONTOS TÉCNICOS A EXPLICAR
+
+- Motor: Godot 4.6.
+- Código organizado por sistemas: campanha, terreno, HUD, atores, som, atmosfera,
+  controlos e arte dos itens.
+- Mundo dividido em 15 regiões com interiores, pisos, colisões e navegação.
+- Sistema de save com cópia de segurança automática.
+- Compatibilidade com teclado, rato e comando.
+- Opções de acessibilidade: legendas, idioma, contraste de perigos, movimento reduzido,
+  intensidade de efeitos, volume independente e dicas contextuais.
+- Finais múltiplos, conquistas, decisões e exploração opcional.
+- Testes preparados para arranque, gravações, pausa, comandos, transições e interações.
+
+FRASE DE APRESENTAÇÃO
+
+«A Bruma é uma aventura de investigação em que explorar não serve apenas para chegar ao
+objetivo: cada documento, conversa e escolha altera a leitura da história e pode mudar o
+final. O projeto foi construído para ser jogável, demonstrável e expansível.»
+
+ANTES DA DEFESA
+
+- Testar o executável numa máquina diferente.
+- Confirmar que o teclado e o comando estão ligados e configurados.
+- Preparar uma gravação ou capturas do lockpick, do combate, das Galerias e de um final.
+- Ter uma cópia do projeto editável e outra da versão jogável.
+- Não depender de uma gravação antiga: usar primeiro os ensaios de apresentação.
