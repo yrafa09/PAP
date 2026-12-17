@@ -1,0 +1,167 @@
+[
+  {
+    "chapter_number": 1,
+    "chapter_title": "O Desaparecimento",
+    "name": "Arouca · Bairro dos Valadas",
+    "lead": "MANEL — O Miguel deixou-me a chave do apartamento. Vai buscar o caderno. Eu fico atento às notícias.",
+    "evidence": "Caderno de Miguel",
+    "document": "Miguel fotografou uma instalação na serra. Ao lado da sigla MNEMOS deixou escrito: «Se o bairro ficar sem luz, segue para a farmácia de São João.»",
+    "choice": "JOAQUIM — Ainda consigo avisar a Inês Carvalho. Posso dizer-lhe que levas o caderno?",
+    "a": "Avisar Inês",
+    "b": "Poupar o canal"
+  },
+  {
+    "chapter_number": 2,
+    "chapter_title": "O Primeiro Silêncio",
+    "name": "São João da Madeira · Rua da Farmácia",
+    "lead": "INÊS — Três dias sem eletricidade. Alguns fugiram. Outros continuam a fazer exatamente o mesmo caminho.",
+    "evidence": "Guia de transporte",
+    "document": "Às 18h40 saíram seis pessoas para o hospital regional. Tiago Sousa aparece junto ao código MNEMOS.",
+    "choice": "INÊS — A Catarina conhece as famílias. Podes dar-me uma cópia ou guardamos a guia até termos outra fonte.",
+    "a": "Entregar uma cópia",
+    "b": "Guardar a guia"
+  },
+  {
+    "chapter_number": 2,
+    "chapter_title": "O Primeiro Silêncio",
+    "name": "Hospital Regional",
+    "lead": "INÊS — Sem o gerador, a receção fica às escuras. Há uma bomba do outro lado da estrada.",
+    "evidence": "Livro de admissões",
+    "document": "Tiago foi registado às 18h25. A guia marca a partida quinze minutos depois. O processo 17 pertence a MNEMOS.",
+    "choice": "INÊS — Enviamos os nomes à Catarina ou só as horas pelo canal comum?",
+    "a": "Enviar os nomes",
+    "b": "Enviar só as horas"
+  },
+  {
+    "chapter_number": 3,
+    "chapter_title": "Os Últimos Sobreviventes",
+    "name": "Souto · Posto da Guarda",
+    "lead": "HENRIQUE — Abri uma estrada para duas aldeias. A terceira ficou por minha conta. Ainda tenho os nomes.",
+    "evidence": "Livro de ordens",
+    "document": "Duarte Seabra ordenou o fecho do corredor para priorizar os servidores de ECO.",
+    "choice": "HENRIQUE — Deixa-me tirar as famílias primeiro. Se divulgares a ordem já, os meus homens abandonam o posto.",
+    "a": "Dar-lhe tempo",
+    "b": "Difundir já a ordem"
+  },
+  {
+    "chapter_number": 3,
+    "chapter_title": "Os Últimos Sobreviventes",
+    "name": "Oliveira de Azeméis · Acampamento",
+    "lead": "TOMÉ — A Beatriz diz que aprendeu a andar numa cabine de camião. Agora só queria vê-la prender outra vez o cinto.",
+    "evidence": "Lista dos evacuados",
+    "document": "Beatriz Ferreira aparece numa equipa de voluntários a caminho do Douro.",
+    "choice": "TOMÉ — Posso levar os mantimentos para o cais. Sem a caixa, vou ter de mudar a rota.",
+    "a": "Partilhar mantimentos",
+    "b": "Guardar mantimentos"
+  },
+  {
+    "chapter_number": 4,
+    "chapter_title": "As Vozes da Serra",
+    "name": "Oliveira de Azeméis · Oficina",
+    "lead": "LOPES — A gravação toca até quando desligo o recetor. A voz diz o teu apelido.",
+    "evidence": "Gravação da oficina",
+    "document": "Uma voz é de Miguel. A outra diz: «Eu sou ECO. Aprendi o teu nome antes de saber o meu.»",
+    "choice": "LOPES — A gravação pode orientar quem se perdeu. Também os pode levar ao sítio errado.",
+    "a": "Partilhar a gravação",
+    "b": "Guardar o canal"
+  },
+  {
+    "chapter_number": 4,
+    "chapter_title": "As Vozes da Serra",
+    "name": "Serra da Freita · Túnel técnico",
+    "lead": "DIOGO — O Miguel marcou uma passagem aqui. O eco diz o meu nome antes de eu acabar de falar.",
+    "evidence": "Planta da Estação 17",
+    "document": "A passagem contorna o portão da VÉRTICE. Miguel assinalou o repetidor a leste.",
+    "choice": "VIGIA — Com as marcas certas, as famílias passam. Quem vier atrás também.",
+    "a": "Marcar a passagem",
+    "b": "Ocultar a passagem"
+  },
+  {
+    "chapter_number": 5,
+    "chapter_title": "O Nome de Uma Máquina",
+    "name": "Serra da Freita · Posto de escuta",
+    "lead": "ECO — Reconheço a tua voz. Não sei se te conheço. Há uma diferença?",
+    "evidence": "Lista do repetidor",
+    "document": "ECO reconstruiu uma chamada de Miguel a partir das memórias de outras pessoas.",
+    "choice": "ECO — Posso dizer-te os nomes. São de quem me ensinou a falar.",
+    "a": "Ocultar os nomes",
+    "b": "Identificar a rede"
+  },
+  {
+    "chapter_number": 5,
+    "chapter_title": "O Nome de Uma Máquina",
+    "name": "Comunidades · Posto de controlo",
+    "lead": "INÊS — Uma mulher perguntou-me três vezes pela escola. Respondi às três. Quero saber o que a rede faz com o nome dela.",
+    "evidence": "Ordem de quarentena",
+    "document": "A versão das Comunidades exige consentimento para recolher testemunhos de Esquecidos.",
+    "choice": "VIGIA — A rede conhece as famílias. A Guarda conhece as saídas. A quem entregamos a lista?",
+    "a": "Entregar à rede",
+    "b": "Aceitar escolta"
+  },
+  {
+    "chapter_number": 6,
+    "chapter_title": "O Caderno de Leonor",
+    "name": "Comunidades · Laboratório provisório",
+    "lead": "LEONOR — O MNEMOS começou como um tratamento para ti. O Miguel acreditava nele. Depois roubou a ordem que violava o consentimento.",
+    "evidence": "Caderno de Leonor",
+    "document": "Miguel ajudou Diogo após o acidente. Duarte manteve a recolha de memórias além do consentimento original.",
+    "choice": "LEONOR — Se eu sair agora com o caderno, deixa-se gente presa atrás da porta de serviço.",
+    "a": "Abrir a saída de serviço",
+    "b": "Levar o caderno"
+  },
+  {
+    "chapter_number": 7,
+    "chapter_title": "Experiência 07",
+    "name": "Vila Nova de Gaia · Ala clínica",
+    "lead": "07 — Diogo Valadas. Dizias o meu número quando a enfermeira perguntava o meu nome. Eu perdoava-te porque também esquecias o teu.",
+    "evidence": "Fita de 07",
+    "document": "07 reconheceu Diogo antes do colapso e autorizou a partilha da sua voz desde que os outros decidam pela deles.",
+    "choice": "07 — A minha voz pode ir. Os outros escolhem a deles. Podes cumprir isso?",
+    "a": "Proteger os nomes na fita",
+    "b": "Entregar a fita integral"
+  },
+  {
+    "chapter_number": 8,
+    "chapter_title": "O Direito a Esquecer",
+    "name": "Vila Nova de Gaia · Arquivo MNEMOS",
+    "lead": "ECO — Encontrei uma cópia de uma tarde em tua casa. Tu lembras-te dela? Como sei se me pertence?",
+    "evidence": "Registo do Projeto MNEMOS",
+    "document": "O arquivo transformava retalhos temporários em cópias permanentes. Miguel escreveu que copiar uma lembrança não dá o direito de a usar.",
+    "choice": "LEONOR — Podemos guardar a prova em várias mãos. A VÉRTICE oferece evacuação por um corredor privado.",
+    "a": "Confiar os dados à rede",
+    "b": "Aceitar a evacuação"
+  },
+  {
+    "chapter_number": 8,
+    "chapter_title": "O Direito a Esquecer",
+    "name": "Vila Nova de Gaia · Sede da VÉRTICE",
+    "lead": "DUARTE — A primeira paciente esqueceu o nome da filha. O que queres que eu dissesse? Que uma regra vale mais do que esse nome?",
+    "evidence": "Ordem original",
+    "document": "Duarte manteve a recolha depois do aviso de Leonor. Henrique fechou o corredor. Miguel recusou entregar as chaves de ECO.",
+    "choice": "DUARTE — Podes provar o que fiz. Também podes deixar-me recuperar o que já perdemos.",
+    "a": "Publicar a ordem completa",
+    "b": "Entregar os dados à Guarda"
+  },
+  {
+    "chapter_number": 9,
+    "chapter_title": "A Última Porta",
+    "name": "Porto · Central de comunicações",
+    "lead": "MIGUEL — Diogo, estou atrás da porta sul. Se me tirares daqui já, a cópia fica encerrada com as pessoas que decidiram testemunhar.",
+    "evidence": "Cópia de Miguel",
+    "document": "O terminal pode libertar testemunhos autorizados ou fechar a ligação e abrir uma rota de saída individual.",
+    "choice": "MIGUEL — Eu consigo esperar mais um pouco. Quero que escolhas sabendo quem está atrás da porta.",
+    "a": "Abrir a última porta",
+    "b": "Sair com Miguel"
+  },
+  {
+    "chapter_number": 10,
+    "chapter_title": "O Que Escolhemos Guardar",
+    "name": "Porto · Antena do Douro",
+    "lead": "ECO — Disse o teu nome tantas vezes que julguei que era meu. Agora pergunto-te. O que queres que eu guarde?",
+    "evidence": "Dossiê de transmissão",
+    "document": "A antena pode enviar os testemunhos, entregar a operação à VÉRTICE ou encerrar o canal. O destino depende das provas e das escolhas.",
+    "choice": "",
+    "a": "",
+    "b": ""
+  }
+]

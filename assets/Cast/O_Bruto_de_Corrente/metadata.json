@@ -1,0 +1,36 @@
+{
+  "group_id": "5c3187ee-c766-45b6-8c50-f6a37dd91c9c",
+  "states": [
+    {
+      "character": {
+        "id": "24ebc6c3-8e83-4032-957d-90d9429fccd7",
+        "name": "Idle",
+        "prompt": "O Bruto de Corrente (Inimigo de Controlo de Multid\u00e3o)\nAspeto F\u00edsico e Lore: Um ex-prisioneiro ou trabalhador industrial de grande porte, com grilh\u00f5es e peda\u00e7os de corrente enferrujada presos aos bra\u00e7os deformados.",
+        "size": {
+          "width": 52,
+          "height": 52
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-11-09T14:04:57.661295+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-09T14:08:24.157550"
+}
